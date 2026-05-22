@@ -19,6 +19,8 @@ vehicle_fix = {
     "Lux": "Luxury"
 }
 
+
+
 df["Vehicle"] = df["Vehicle"].replace(vehicle_fix)
 
 # Blank Vehicle rows that start with V are Vans
